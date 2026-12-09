@@ -1,0 +1,12 @@
+.env
+.DS_Store
+.idea/
+.iml
+target/
+build/
+.gradle/
+.venv/
+__pycache__/
+.pytest_cache/
+data/generated/
+.cache/
