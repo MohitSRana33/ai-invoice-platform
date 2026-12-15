@@ -26,8 +26,6 @@ def _build(settings: Settings, provider: str | None = None) -> LlmClient:
         case _:
             raise ValueError(f"{provider} is not supported.")
 
-
-
 def _require(value: str, name: str) -> None:
     if not value:
         raise ValueError(f"{name} is required. Add it to your .env file.")
