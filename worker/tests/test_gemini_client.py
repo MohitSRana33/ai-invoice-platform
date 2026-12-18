@@ -24,4 +24,8 @@ def test_gemini_extracts_invoice():
     assert invoice.invoice_number == "SE/2026/0457"
     assert invoice.invoice_date == datetime.date(2026, 11, 28)
     assert invoice.total == Decimal("2360.00")
+    assert invoice.buyer.gstin == "29AAGFM5678K1Z2"
+    assert len(invoice.items) == 2
+    assert invoice.tax.igst == Decimal("360.00")
+    assert invoice.tax.cgst == Decimal("0")
 

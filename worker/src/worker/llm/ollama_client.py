@@ -13,6 +13,8 @@ class OllamaClient:
             model = self.model,
             messages = [{"role": "user", "content": promt}],
             format = schema,
-            options ={"temperature": 0},
+            think=False,
+            keep_alive= "30m",
+            options ={"temperature": 0, "num_ctx": 4096, "num_predict": 1024},
         )
         return json.loads(response.message.content)

@@ -1,12 +1,15 @@
 TAX INVOICE
 Sharma Electronics Pvt Ltd, Baner Road, Pune
-GSTIN: 27AABCS1234F1Z5
+GSTIN: 27AABCS1234F1Z5   State: Maharashtra (27)
 Invoice No: SE/2026/0457
-Invoice Data: 28-11-2026
+Invoice Date: 28-11-2026
 
-Item            Qty  Rate    Amount
-USB-C Cable 1m   4   250.00   1000.00
-Wireless Mouse   2   500.00   1000.00
-                     Subtotal  2000.00
-                     IGST 18%   360.00
-                   Grand Total INR 2360.00
+Bill To: Mehta Retail LLP, MG Road, Bengaluru
+GSTIN: 29AAGFM5678K1Z2   State: Karnataka (29)
+
+Item               HSN    Qty   Rate     Amount
+USB-C Cable 1m     8544    4    250.00   1,000.00
+Wireless Mouse     8471    2    500.00   1,000.00
+                              Subtotal    2,000.00
+                              IGST 18%      360.00
+                              Grand Total INR 2,360.00

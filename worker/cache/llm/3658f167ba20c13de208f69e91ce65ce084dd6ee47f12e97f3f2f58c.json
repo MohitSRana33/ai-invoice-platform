@@ -1,0 +1,38 @@
+{
+  "buyer": {
+    "address": "MG Road, Bengaluru",
+    "gstin": "29AAGFM5678K1Z2",
+    "name": "Mehta Retail LLP",
+    "state_code": "29"
+  },
+  "currency": "INR",
+  "invoice_date": "2026-11-28",
+  "invoice_number": "SE/2026/0457",
+  "items": [
+    {
+      "amount": "1000.00",
+      "description": "USB-C Cable 1m",
+      "hsn_code": "8544",
+      "quantity": "4",
+      "unit_price": "250.00"
+    },
+    {
+      "amount": "1000.00",
+      "description": "Wireless Mouse",
+      "hsn_code": "8471",
+      "quantity": "2",
+      "unit_price": "500.00"
+    }
+  ],
+  "seller": {
+    "address": "Baner Road, Pune",
+    "gstin": "27AABCS1234F1Z5",
+    "name": "Sharma Electronics Pvt Ltd",
+    "state_code": "27"
+  },
+  "subtotal": "2000.00",
+  "tax": {
+    "igst": "360.00"
+  },
+  "total": "2360.00"
+}

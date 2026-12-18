@@ -7,7 +7,7 @@ from worker.llm.ollama_client import OllamaClient
 
 def create_client(settings: Settings, provider: str | None = None, use_cache: bool = True) -> LlmClient:
     client = _build(settings, provider)
-    if use_cache and client.name == "mock":
+    if use_cache and client.name != "mock":
         return CachedClient(client)
     return client
 

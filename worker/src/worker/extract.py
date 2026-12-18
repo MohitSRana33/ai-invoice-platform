@@ -39,7 +39,7 @@ def main() -> None:
         providers = [args.provider or settings.llm_provider]
     text = args.file.read_text()
 
-    results = {p: run_one(p, text, settings, args.no_cache) for p in providers}
+    results = {p: run_one(p, text, settings, not args.no_cache) for p in providers}
 
     if None in results.values():
         sys.exit(0)

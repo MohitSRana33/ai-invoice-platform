@@ -26,4 +26,3 @@ dev = [
     "pytest>=9.2.0",
 ]
 
-extract="worker.extract:main"
